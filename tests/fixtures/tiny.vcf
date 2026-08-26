@@ -1,0 +1,9 @@
+##fileformat=VCFv4.2
+##contig=<ID=chr5>
+##contig=<ID=chr11>
+##contig=<ID=chr15>
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	PROBAND01
+chr5	900000	.	A	G	100	PASS	.	GT	0/1
+5	900001	.	T	C	100	PASS	.	GT	0/1
+chr11	1000	.	C	T	100	PASS	.	GT	0/1
+chr15	40170000	.	G	A	100	q10	.	GT	1/1

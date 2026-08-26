@@ -1,0 +1,23 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+
+# Gated challenge data and derived individual-level artifacts.
+data/raw/*
+data/interim/*
+data/processed/*
+!data/raw/README.md
+!data/interim/README.md
+!data/processed/README.md
+
+# Keep private writeups out of accidental public submission repos.
+reports/private/*
+!reports/private/README.md
+
+# Keep candidate predictions and packaged submissions private until an
+# intentional challenge upload.
+submissions/*
+!submissions/README.md
