@@ -29,6 +29,7 @@ def run(cmd: list[str]) -> None:
 def main() -> None:
     run([sys.executable, "-B", "scripts/validate_track1_csv.py", "tests/fixtures/track1_valid.csv"])
     run([sys.executable, "-B", "scripts/summarize_vcf.py", "tests/fixtures/tiny.vcf"])
+    run([sys.executable, "-B", "scripts/track2_public_evidence.py", "--no-network"])
 
     extract = load_module("extract_known_loci", ROOT / "scripts" / "extract_known_loci.py")
     sys.path.insert(0, str(ROOT / "scripts"))

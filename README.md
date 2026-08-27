@@ -98,6 +98,21 @@ Validate a candidate CSV before uploading it to the Space:
 python3 scripts/validate_track1_csv.py submissions/track1.csv
 ```
 
+## Track 2 public evidence
+
+After nominating a causal gene, collect a small public-only evidence snapshot
+for Track 2 drug-repurposing triage:
+
+```bash
+python3 scripts/track2_public_evidence.py \
+  --out data/interim/track2_public_evidence.json
+```
+
+The script queries ChEMBL and Reactome by public gene, drug, and pathway
+identifiers only. It is safe to keep in the public repository because it does
+not include gated VCF coordinates, phenotype strings, or private candidate
+calls.
+
 Important scoring details from the Space source:
 
 - coordinates must be GRCh38 and chromosome values should look like `chr15`;
